@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	  No app sandbox — this is a developer tool that needs to:
+	    1. Spawn arbitrary MCP server subprocesses (npx, node, python, etc.)
+	    2. Access the filesystem for MCP file tools
+	    3. Make outbound HTTPS requests to the Claude API
+	  Sandboxing blocks subprocess launching, so it's intentionally disabled.
+	-->
+	<key>com.apple.security.app-sandbox</key>
+	<false/>
+	<key>com.apple.security.network.client</key>
+	<true/>
+</dict>
+</plist>

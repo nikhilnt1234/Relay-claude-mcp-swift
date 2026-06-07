@@ -1,0 +1,48 @@
+# ── Xcode ────────────────────────────────────────────────────────────────────
+*.xcuserstate
+*.xcscmblueprint
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+xcuserdata/
+DerivedData/
+build/
+*.xccheckout
+
+# Xcode per-user settings (keybindings, window layout, breakpoints) — not needed in repo
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Allow the shared scheme (needed to build on CI / other machines)
+!*.xcodeproj/xcshareddata/
+
+# ── Swift Package Manager ─────────────────────────────────────────────────────
+.build/
+.swiftpm/
+*.resolved          # uncomment to allow lock-file commits
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# ── Secrets / credentials — NEVER commit these ────────────────────────────────
+*.env
+.env.*
+Secrets.swift
+secrets.plist
+*-credentials.json
+*.p8               # Apple push-notification private keys
+*.mobileprovision
+
+# ── Editor / IDE ──────────────────────────────────────────────────────────────
+.vscode/
+*.swp
+*~

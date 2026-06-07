@@ -1,0 +1,444 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BB000000000000000021AA /* SwiftMCPClientApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000021AA /* SwiftMCPClientApp.swift */; };
+		BB000000000000000022AA /* MCPServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000022AA /* MCPServer.swift */; };
+		BB000000000000000023AA /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000023AA /* ChatMessage.swift */; };
+		BB000000000000000024AA /* Tool.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000024AA /* Tool.swift */; };
+		BB000000000000000025AA /* ToolCall.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000025AA /* ToolCall.swift */; };
+		BB000000000000000026AA /* ClaudeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000026AA /* ClaudeService.swift */; };
+		BB000000000000000027AA /* MCPService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000027AA /* MCPService.swift */; };
+		BB000000000000000028AA /* StdioTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000028AA /* StdioTransport.swift */; };
+		BB000000000000000029AA /* SSETransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000029AA /* SSETransport.swift */; };
+		BB000000000000000030AA /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000030AA /* KeychainHelper.swift */; };
+		BB000000000000000031AA /* JSONRPCHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000031AA /* JSONRPCHelper.swift */; };
+		BB000000000000000032AA /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000032AA /* ChatViewModel.swift */; };
+		BB000000000000000033AA /* ServerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000033AA /* ServerViewModel.swift */; };
+		BB000000000000000034AA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000034AA /* ContentView.swift */; };
+		BB000000000000000035AA /* ServerListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000035AA /* ServerListView.swift */; };
+		BB000000000000000036AA /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000036AA /* ChatView.swift */; };
+		BB000000000000000037AA /* MessageBubble.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000037AA /* MessageBubble.swift */; };
+		BB000000000000000038AA /* ToolCallCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000038AA /* ToolCallCard.swift */; };
+		BB000000000000000039AA /* AddServerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000039AA /* AddServerSheet.swift */; };
+		BB000000000000000040AA /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000040AA /* SettingsView.swift */; };
+		BB000000000000000041AA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA000000000000000041AA /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA000000000000000021AA /* SwiftMCPClientApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftMCPClientApp.swift; sourceTree = "<group>"; };
+		AA000000000000000022AA /* MCPServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MCPServer.swift; sourceTree = "<group>"; };
+		AA000000000000000023AA /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
+		AA000000000000000024AA /* Tool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tool.swift; sourceTree = "<group>"; };
+		AA000000000000000025AA /* ToolCall.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolCall.swift; sourceTree = "<group>"; };
+		AA000000000000000026AA /* ClaudeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeService.swift; sourceTree = "<group>"; };
+		AA000000000000000027AA /* MCPService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MCPService.swift; sourceTree = "<group>"; };
+		AA000000000000000028AA /* StdioTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StdioTransport.swift; sourceTree = "<group>"; };
+		AA000000000000000029AA /* SSETransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSETransport.swift; sourceTree = "<group>"; };
+		AA000000000000000030AA /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		AA000000000000000031AA /* JSONRPCHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONRPCHelper.swift; sourceTree = "<group>"; };
+		AA000000000000000032AA /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
+		AA000000000000000033AA /* ServerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerViewModel.swift; sourceTree = "<group>"; };
+		AA000000000000000034AA /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA000000000000000035AA /* ServerListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerListView.swift; sourceTree = "<group>"; };
+		AA000000000000000036AA /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		AA000000000000000037AA /* MessageBubble.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageBubble.swift; sourceTree = "<group>"; };
+		AA000000000000000038AA /* ToolCallCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolCallCard.swift; sourceTree = "<group>"; };
+		AA000000000000000039AA /* AddServerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddServerSheet.swift; sourceTree = "<group>"; };
+		AA000000000000000040AA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AA000000000000000041AA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA000000000000000042AA /* SwiftMCPClient.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SwiftMCPClient.entitlements; sourceTree = "<group>"; };
+		AA000000000000000043AA /* SwiftMCPClient.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftMCPClient.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DD000000000000000003AA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA000000000000000002AA = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000003AA /* SwiftMCPClient */,
+				AA000000000000000004AA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA000000000000000003AA /* SwiftMCPClient */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000010AA /* App */,
+				AA000000000000000011AA /* Models */,
+				AA000000000000000012AA /* Services */,
+				AA000000000000000013AA /* Utilities */,
+				AA000000000000000014AA /* ViewModels */,
+				AA000000000000000015AA /* Views */,
+				AA000000000000000041AA /* Assets.xcassets */,
+				AA000000000000000042AA /* SwiftMCPClient.entitlements */,
+			);
+			path = SwiftMCPClient;
+			sourceTree = "<group>";
+		};
+		AA000000000000000004AA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000043AA /* SwiftMCPClient.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA000000000000000010AA /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000021AA /* SwiftMCPClientApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AA000000000000000011AA /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000022AA /* MCPServer.swift */,
+				AA000000000000000023AA /* ChatMessage.swift */,
+				AA000000000000000024AA /* Tool.swift */,
+				AA000000000000000025AA /* ToolCall.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA000000000000000012AA /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000026AA /* ClaudeService.swift */,
+				AA000000000000000027AA /* MCPService.swift */,
+				AA000000000000000028AA /* StdioTransport.swift */,
+				AA000000000000000029AA /* SSETransport.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AA000000000000000013AA /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000030AA /* KeychainHelper.swift */,
+				AA000000000000000031AA /* JSONRPCHelper.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		AA000000000000000014AA /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000032AA /* ChatViewModel.swift */,
+				AA000000000000000033AA /* ServerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		AA000000000000000015AA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000034AA /* ContentView.swift */,
+				AA000000000000000035AA /* ServerListView.swift */,
+				AA000000000000000036AA /* ChatView.swift */,
+				AA000000000000000037AA /* MessageBubble.swift */,
+				AA000000000000000038AA /* ToolCallCard.swift */,
+				AA000000000000000039AA /* AddServerSheet.swift */,
+				AA000000000000000040AA /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CC000000000000000001AA /* SwiftMCPClient */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF000000000000000002AA /* Build configuration list for PBXNativeTarget "SwiftMCPClient" */;
+			buildPhases = (
+				DD000000000000000003AA /* Frameworks */,
+				DD000000000000000001AA /* Sources */,
+				DD000000000000000002AA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SwiftMCPClient;
+			productName = SwiftMCPClient;
+			productReference = AA000000000000000043AA /* SwiftMCPClient.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA000000000000000001AA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					CC000000000000000001AA = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = FF000000000000000001AA /* Build configuration list for PBXProject "SwiftMCPClient" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA000000000000000002AA;
+			productRefGroup = AA000000000000000004AA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CC000000000000000001AA /* SwiftMCPClient */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DD000000000000000002AA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB000000000000000041AA /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DD000000000000000001AA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB000000000000000021AA /* SwiftMCPClientApp.swift in Sources */,
+				BB000000000000000022AA /* MCPServer.swift in Sources */,
+				BB000000000000000023AA /* ChatMessage.swift in Sources */,
+				BB000000000000000024AA /* Tool.swift in Sources */,
+				BB000000000000000025AA /* ToolCall.swift in Sources */,
+				BB000000000000000026AA /* ClaudeService.swift in Sources */,
+				BB000000000000000027AA /* MCPService.swift in Sources */,
+				BB000000000000000028AA /* StdioTransport.swift in Sources */,
+				BB000000000000000029AA /* SSETransport.swift in Sources */,
+				BB000000000000000030AA /* KeychainHelper.swift in Sources */,
+				BB000000000000000031AA /* JSONRPCHelper.swift in Sources */,
+				BB000000000000000032AA /* ChatViewModel.swift in Sources */,
+				BB000000000000000033AA /* ServerViewModel.swift in Sources */,
+				BB000000000000000034AA /* ContentView.swift in Sources */,
+				BB000000000000000035AA /* ServerListView.swift in Sources */,
+				BB000000000000000036AA /* ChatView.swift in Sources */,
+				BB000000000000000037AA /* MessageBubble.swift in Sources */,
+				BB000000000000000038AA /* ToolCallCard.swift in Sources */,
+				BB000000000000000039AA /* AddServerSheet.swift in Sources */,
+				BB000000000000000040AA /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		EE000000000000000001AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EE000000000000000002AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		EE000000000000000003AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SwiftMCPClient/SwiftMCPClient.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableDescription = "Native Swift MCP client for Claude";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swiftmcpclient;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		EE000000000000000004AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SwiftMCPClient/SwiftMCPClient.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableDescription = "Native Swift MCP client for Claude";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swiftmcpclient;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FF000000000000000001AA /* Build configuration list for PBXProject "SwiftMCPClient" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE000000000000000001AA /* Debug */,
+				EE000000000000000002AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF000000000000000002AA /* Build configuration list for PBXNativeTarget "SwiftMCPClient" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE000000000000000003AA /* Debug */,
+				EE000000000000000004AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = AA000000000000000001AA /* Project object */;
+}
